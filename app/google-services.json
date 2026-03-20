@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1068031327828",
+    "project_id": "esportium-59b23",
+    "storage_bucket": "esportium-59b23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068031327828:android:df51faacc5317cd27037c1",
+        "android_client_info": {
+          "package_name": "com.darianmd.esportium"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoup__taUFrbxW8WoBvzJI8frf108UVLU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
